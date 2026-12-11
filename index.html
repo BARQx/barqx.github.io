@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nashit Ahmed Barq (BARQx)</title>
+  <meta name="description" content="Nashit Ahmed Barq (BARQx): software engineer and open-source contributor working on Urdu input standards, comparative linguistic tooling, and bilingual RTL web publishing." />
+  <meta property="og:title" content="Nashit Ahmed Barq (BARQx)" />
+  <meta property="og:description" content="Software engineer and open-source contributor working on xkeyboard-config, SIL Keyman, Semitic lexicon tooling, and bilingual RTL web systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://barqx.me/" />
+  <meta property="og:image" content="https://barqx.me/assets/avatar.png" />
+  <link rel="icon" href="assets/avatar.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var saved = localStorage.getItem("barqx-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="identity">
+      <img class="avatar" src="assets/avatar.png" alt="Nashit Ahmed Barq" width="72" height="72" />
+      <div>
+        <h1>Nashit Ahmed Barq</h1>
+        <p class="subtitle">Software engineer and open-source contributor, Pakistan.</p>
+      </div>
+    </div>
+    <nav class="link-row header-links" aria-label="Links">
+      <a href="mailto:contact@barqx.me">contact@barqx.me</a>
+      <a href="https://github.com/BARQx" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://gitlab.freedesktop.org/BARQx" target="_blank" rel="noopener noreferrer">GitLab</a>
+      <a href="https://www.linkedin.com/in/barqx/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://youtube.com/@aadhibaat" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>
+        I build open-source language infrastructure and bilingual right-to-left (RTL) web software, with a focus on standards-compliant Urdu input across desktop and web platforms and on tools that make Urdu and Semitic-language texts easier to read and study.
+      </p>
+      <p>
+        Most of this work happens in two places: the Pak Urdu Phonetic layout, which I maintain upstream in <code>xkeyboard-config</code> and SIL Keyman, and AadhiBaat, an open-access Urdu literary platform and YouTube channel that I founded and run as its engineer and content creator.
+      </p>
+    </section>
+
+    <section aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected Work</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Pak Urdu Phonetic (xkeyboard-config &amp; SIL Keyman)</h3>
+          <span class="meta">2025-present / MIT</span>
+        </div>
+        <p>
+          Cross-platform port of the Pak Urdu Installer, a Windows-only phonetic Urdu layout by mBilalm, covering 160+ mappings across Base, Shift, AltGr, and Shift+AltGr layers.
+        </p>
+        <p>
+          Merged into freedesktop.org <code>xkeyboard-config</code> 2.46 (X11/Wayland) as <code>pk(pak_urdu_phonetic)</code> through MR !839. When maintainers asked for evidence of an existing user base, I documented adoption of the original Windows layout: 1.1M+ views across installation tutorials and 570K+ downloads from third-party software sites.
+        </p>
+        <p>
+          Also merged into SIL International Keyman (PR #3633) with desktop, web, and on-screen keyboard targets, after replacing six Private Use Area codepoints with standard Unicode. The Keyman package has 16,913 downloads as of December 2026 (1,650 per month).
+        </p>
+        <div class="link-row entry-links">
+          <a href="https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/merge_requests/839" target="_blank" rel="noopener noreferrer">xkeyboard-config MR !839</a>
+          <a href="https://github.com/keymanapp/keyboards/pull/3633" target="_blank" rel="noopener noreferrer">Keyman PR #3633</a>
+          <a href="https://keyman.com/keyboards/pak_urdu_phonetic" target="_blank" rel="noopener noreferrer">Keyman listing</a>
+          <a href="https://barqx.github.io/pak-urdu-phonetic/" target="_blank" rel="noopener noreferrer">Layout explorer</a>
+          <a href="https://xkeyboard-config.freedesktop.org/blog/2-46-release/" target="_blank" rel="noopener noreferrer">XKB 2.46 release notes</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Qur'anic Arabic Cognate &amp; Lexicon Portal</h3>
+          <span class="meta">2026 / MIT</span>
+        </div>
+        <p>
+          Client-side comparative Semitic root analyzer and multi-dictionary portal built in vanilla JavaScript, HTML, and CSS.
+          Reconstructs Qur'anic Arabic triliteral roots across six scripts (Arabic, Nabataean, Hebrew, Syriac, Musnad/Sabaic, and Ge'ez) using historical sound-shift rules, alternate-spelling fallbacks, and weak-letter morphology detection.
+          Integrates live Sefaria API lookups (BDB, Klein, Jastrow), Wiktionary, Johns Hopkins CAL, Lane's Lexicon, Hans Wehr, and Markdown research brief export.
+        </p>
+        <div class="link-row entry-links">
+          <a href="https://qcl.barqx.me" target="_blank" rel="noopener noreferrer">qcl.barqx.me</a>
+          <a href="https://github.com/BARQx/quran-cognate-lexicon" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>AadhiBaat (aadhibaat.org &amp; YouTube)</h3>
+          <span class="meta">2018-present</span>
+        </div>
+        <p>
+          Open-access Urdu literary platform focused on Allama Muhammad Iqbal's poetry and philosophy.
+          Replaced an Elementor page-builder setup with 23 purpose-built WordPress plugins covering bidirectional Urdu/English text handling, a poetry reader with <em>Farhang</em> (glossary) tables, a verse carousel image generator, Unicode-aware reading-time estimates, and LiteSpeed-to-Cloudflare cache purge synchronization.
+          The site has reached 1.4M+ search impressions and 84K+ organic sessions (3m 52s average engagement), alongside 287K+ subscribers and 27.6M+ cumulative views on YouTube.
+        </p>
+        <div class="link-row entry-links">
+          <a href="https://aadhibaat.org" target="_blank" rel="noopener noreferrer">aadhibaat.org</a>
+          <a href="https://youtube.com/@aadhibaat" target="_blank" rel="noopener noreferrer">YouTube (@aadhibaat)</a>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Android Applications (private)</h3>
+          <span class="meta">2018-2025 / Java</span>
+        </div>
+        <p>
+          Four native Java apps built as private projects, including an offline-first lecture audio platform and a bilingual English/Urdu reader with 450+ RTL chapters.
+        </p>
+        <div class="link-row entry-links">
+          <a href="https://www.linkedin.com/in/barqx/details/projects/" target="_blank" rel="noopener noreferrer">Details on LinkedIn</a>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience &amp; Education</h2>
+      <div class="row-list">
+        <div class="row">
+          <div class="row-date">2026-present</div>
+          <div>
+            <div class="row-title">Urdu AI Content Expert</div>
+            <div class="row-org">LILT AI (Contract, Remote)</div>
+            <div class="row-desc">Evaluating and refining AI-generated Urdu outputs for linguistic accuracy, cultural fidelity, and fluency in AI training pipelines.</div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="row-date">2018-present</div>
+          <div>
+            <div class="row-title">Founder &amp; Engineer</div>
+            <div class="row-org">AadhiBaat (aadhibaat.org)</div>
+            <div class="row-desc">Architecture, custom WordPress plugin development, bilingual RTL publishing, and long-form educational video production.</div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="row-date">2017-present</div>
+          <div>
+            <div class="row-title">Software Engineer</div>
+            <div class="row-org">Novam Lineam (self-employed)</div>
+            <div class="row-desc">Label for my open-source work, including Pak Urdu Phonetic and the Qur'anic Arabic Cognate &amp; Lexicon Portal, and earlier private Android projects.</div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="row-date">2017-2021</div>
+          <div>
+            <div class="row-title">B.S. in Computer Science</div>
+            <div class="row-org">University of Agriculture, Faisalabad (3.52 CGPA)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Nashit Ahmed Barq, Toba Tek Singh, Pakistan</span>
+    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">Switch to dark</button>
+  </footer>
+
+  <script>
+    (function () {
+      var key = "barqx-theme";
+      var root = document.documentElement;
+      var btn = document.getElementById("theme-toggle");
+
+      function currentTheme() {
+        var saved = localStorage.getItem(key);
+        if (saved === "light" || saved === "dark") return saved;
+        return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+
+      function render(theme) {
+        var other = theme === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", theme);
+        btn.textContent = "Switch to " + other;
+        btn.setAttribute("aria-label", "Switch to " + other + " mode");
+      }
+
+      render(currentTheme());
+
+      btn.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem(key, next);
+        render(next);
+      });
+    })();
+  </script>
+</body>
+</html>
