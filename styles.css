@@ -172,6 +172,21 @@ p:last-child {
   margin-bottom: 0;
 }
 
+.highlight {
+  margin-top: 18px;
+  padding: 12px 14px;
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
+.highlight strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Work entries */
 .entry {
   margin-bottom: 36px;
